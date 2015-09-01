@@ -1,0 +1,46 @@
+- Other
+	- Subject
+		- Parent
+	- Classroom
+		- Timeslot
+	- Teacher
+	- Student
+	- Department
+	- Lab
+	- Student Applicant
+	- Application Form
+	- Admission
+- Program (S.S.C)
+	- Year
+		- 1st
+			- Semester 1
+		- 2nd
+		- 3rd
+	- Batch
+		- 2025
+		- 2024
+		- 2023
+	- Course
+		- Math
+		- Science
+		- History
+	- Lecture
+		- Course
+			- Math 3
+				- Lecture 1
+				- Lecture 2
+	- Schedule
+		- Batch / Year
+- Program (B.S.C)
+	- Year
+		- 1st
+		- 2nd
+	- Batch
+		- 2019
+		- 2018
+	- Course
+		- Physics I
+		- Physics II
+	
+	
+		
