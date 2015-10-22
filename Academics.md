@@ -1,0 +1,1 @@
+Academics Module can be used by schools, colleges etc
